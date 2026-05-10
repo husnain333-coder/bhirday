@@ -1,0 +1,25 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+html, body, #root {
+  width: 100%;
+  min-height: 100vh;
+  background: #ffffff;
+  font-family: 'Nunito', sans-serif;
+  overflow-x: hidden;
+}
+
+:root {
+  --pink: #ff6eb4;
+  --rose: #ff3d7f;
+  --yellow: #ffe066;
+  --peach: #ffb347;
+  --purple: #c084fc;
+  --lavender: #e9d5ff;
+  --mint: #86efac;
+  --sky: #7dd3fc;
+  --white: #ffffff;
+}
